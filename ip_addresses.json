@@ -1,0 +1,103 @@
+[
+  {
+    "id": 1,
+    "ip_address": "198.51.100.5",
+    "name": "Lorem ipsum dolor"
+  },
+  {
+    "id": 2,
+    "ip_address": "203.0.113.22/32",
+    "name": "Sit amet consectetur"
+  },
+  {
+    "id": 3,
+    "ip_address": "2001:db8:85a3::8a2e:370:7334",
+    "name": "Adipiscing elit sed"
+  },
+  {
+    "id": 4,
+    "ip_address": "2001:db8:1::ab:c/128",
+    "name": "Do eiusmod tempor"
+  },
+  {
+    "id": 5,
+    "ip_address": "192.0.2.0/24",
+    "name": "Incididunt ut labore"
+  },
+  {
+    "id": 6,
+    "ip_address": "2001:db8:cafe::/48",
+    "name": "Et dolore magna"
+  },
+  {
+    "id": 7,
+    "ip_address": "10.10.10.1",
+    "name": "Aliqua ut enim"
+  },
+  {
+    "id": 8,
+    "ip_address": "172.16.31.54/32",
+    "name": "Ad minim veniam"
+  },
+  {
+    "id": 9,
+    "ip_address": "2606:4700:4700::1111",
+    "name": "Quis nostrud exercitation"
+  },
+  {
+    "id": 10,
+    "ip_address": "2a00:1450:4009:81e::200e",
+    "name": "Ullamco laboris nisi"
+  },
+  {
+    "id": 11,
+    "ip_address": "8.8.8.8",
+    "name": "Ut aliquip ex"
+  },
+  {
+    "id": 12,
+    "ip_address": "1.1.1.1/32",
+    "name": "Ea commodo consequat"
+  },
+  {
+    "id": 13,
+    "ip_address": "2001:4860:4860::8888",
+    "name": "Duis aute irure"
+  },
+  {
+    "id": 14,
+    "ip_address": "2001:4860:4860::8844/128",
+    "name": "Dolor in reprehenderit"
+  },
+  {
+    "id": 15,
+    "ip_address": "104.16.0.0/16",
+    "name": "In voluptate velit"
+  },
+  {
+    "id": 16,
+    "ip_address": "2400:cb00:2049::1",
+    "name": "Esse cillum dolore"
+  },
+  {
+    "id": 17,
+    "ip_address": "199.83.128.1",
+    "name": "Eu fugiat nulla"
+  },
+  {
+    "id": 18,
+    "ip_address": "2c0f:f248::/32",
+    "name": "Pariatur excepteur sint"
+  },
+  {
+    "id": 19,
+    "ip_address": "45.33.32.156",
+    "name": "Occaecat cupidatat non"
+  },
+  {
+    "id": 20,
+    "ip_address": "2002:c0a8:101::/48",
+    "name": "Proident sunt in"
+  }
+]
+
